@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="620"
+     viewBox="0 0 1200 620">
+
+  <defs>
+    <marker id="flecha" markerWidth="9" markerHeight="9"
+            refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="620" rx="22" fill="#eef5f1"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="600" y="48" text-anchor="middle"
+          font-size="31" font-weight="bold" fill="#123c33">
+      CIRCUITOS COMBINACIONALES DE DATOS
+    </text>
+
+    <text x="600" y="80" text-anchor="middle"
+          font-size="18" fill="#52665f">
+      Selección, distribución, codificación y decodificación
+    </text>
+
+    <!-- Multiplexor -->
+
+    <rect x="40" y="105" width="545" height="225"
+          rx="15" fill="#ffffff" stroke="#b5cec2"/>
+
+    <text x="312" y="139" text-anchor="middle"
+          font-size="23" font-weight="bold" fill="#123c33">
+      MULTIPLEXOR 4:1
+    </text>
+
+    <rect x="220" y="163" width="175" height="115"
+          rx="10" fill="#0f766e"/>
+
+    <text x="307" y="226" text-anchor="middle"
+          font-size="25" font-weight="bold" fill="#ffffff">
+      MUX
+    </text>
+
+    <g stroke="#0f766e" stroke-width="3"
+       marker-end="url(#flecha)">
+      <line x1="130" y1="179" x2="220" y2="179"/>
+      <line x1="130" y1="205" x2="220" y2="205"/>
+      <line x1="130" y1="231" x2="220" y2="231"/>
+      <line x1="130" y1="257" x2="220" y2="257"/>
+      <line x1="395" y1="220" x2="495" y2="220"/>
+    </g>
+
+    <g font-size="18" fill="#123c33">
+      <text x="100" y="185">I0</text>
+      <text x="100" y="211">I1</text>
+      <text x="100" y="237">I2</text>
+      <text x="100" y="263">I3</text>
+      <text x="510" y="226">Y</text>
+    </g>
+
+    <text x="312" y="309" text-anchor="middle"
+          font-size="17" fill="#52665f">
+      Selecciona una de varias entradas
+    </text>
+
+    <!-- Demultiplexor -->
+
+    <rect x="615" y="105" width="545" height="225"
+          rx="15" fill="#ffffff" stroke="#b5cec2"/>
+
+    <text x="887" y="139" text-anchor="middle"
+          font-size="23" font-weight="bold" fill="#123c33">
+      DEMULTIPLEXOR 1:4
+    </text>
+
+    <rect x="800" y="163" width="175" height="115"
+          rx="10" fill="#0f766e"/>
+
+    <text x="887" y="226" text-anchor="middle"
+          font-size="25" font-weight="bold" fill="#ffffff">
+      DEMUX
+    </text>
+
+    <g stroke="#0f766e" stroke-width="3"
+       marker-end="url(#flecha)">
+      <line x1="705" y1="220" x2="800" y2="220"/>
+      <line x1="975" y1="179" x2="1070" y2="179"/>
+      <line x1="975" y1="205" x2="1070" y2="205"/>
+      <line x1="975" y1="231" x2="1070" y2="231"/>
+      <line x1="975" y1="257" x2="1070" y2="257"/>
+    </g>
+
+    <g font-size="18" fill="#123c33">
+      <text x="670" y="226">D</text>
+      <text x="1080" y="185">Y0</text>
+      <text x="1080" y="211">Y1</text>
+      <text x="1080" y="237">Y2</text>
+      <text x="1080" y="263">Y3</text>
+    </g>
+
+    <text x="887" y="309" text-anchor="middle"
+          font-size="17" fill="#52665f">
+      Distribuye una entrada hacia una salida
+    </text>
+
+    <!-- Codificador -->
+
+    <rect x="40" y="355" width="545" height="225"
+          rx="15" fill="#ffffff" stroke="#b5cec2"/>
+
+    <text x="312" y="390" text-anchor="middle"
+          font-size="23" font-weight="bold" fill="#123c33">
+      CODIFICADOR 8:3
+    </text>
+
+    <rect x="215" y="420" width="190" height="95"
+          rx="10" fill="#0f766e"/>
+
+    <text x="310" y="475" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#ffffff">
+      Codificador
+    </text>
+
+    <line x1="130" y1="467" x2="215" y2="467"
+          stroke="#0f766e" stroke-width="3"
+          marker-end="url(#flecha)"/>
+
+    <line x1="405" y1="467" x2="490" y2="467"
+          stroke="#0f766e" stroke-width="3"
+          marker-end="url(#flecha)"/>
+
+    <text x="80" y="473" font-size="19" fill="#123c33">I6</text>
+    <text x="500" y="473" font-size="19" fill="#123c33">110</text>
+
+    <text x="312" y="550" text-anchor="middle"
+          font-size="17" fill="#52665f">
+      Una entrada activa se representa con un código
+    </text>
+
+    <!-- Decodificador -->
+
+    <rect x="615" y="355" width="545" height="225"
+          rx="15" fill="#ffffff" stroke="#b5cec2"/>
+
+    <text x="887" y="390" text-anchor="middle"
+          font-size="23" font-weight="bold" fill="#123c33">
+      DECODIFICADOR 3:8
+    </text>
+
+    <rect x="790" y="420" width="200" height="95"
+          rx="10" fill="#0f766e"/>
+
+    <text x="890" y="475" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#ffffff">
+      Decodificador
+    </text>
+
+    <line x1="700" y1="467" x2="790" y2="467"
+          stroke="#0f766e" stroke-width="3"
+          marker-end="url(#flecha)"/>
+
+    <line x1="990" y1="467" x2="1080" y2="467"
+          stroke="#0f766e" stroke-width="3"
+          marker-end="url(#flecha)"/>
+
+    <text x="650" y="473" font-size="19" fill="#123c33">110</text>
+    <text x="1090" y="473" font-size="19" fill="#123c33">Y6</text>
+
+    <text x="887" y="550" text-anchor="middle"
+          font-size="17" fill="#52665f">
+      Identifica una salida mediante un código
+    </text>
+
+  </g>
+
+</svg>
