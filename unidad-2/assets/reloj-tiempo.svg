@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="500"
+     viewBox="0 0 1200 500">
+
+  <rect width="1200" height="500"
+        rx="22" fill="#eef5f1"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="600" y="52"
+          font-size="32" font-weight="bold"
+          text-anchor="middle" fill="#123c33">
+      SEÑAL DE RELOJ DIGITAL
+    </text>
+
+    <text x="600" y="85"
+          font-size="18"
+          text-anchor="middle" fill="#52665f">
+      Periodo, frecuencia, flancos y ciclo de trabajo
+    </text>
+
+    <rect x="45" y="110" width="1110"
+          height="260" rx="15" fill="#ffffff"/>
+
+    <!-- Niveles lógicos -->
+
+    <text x="65" y="185"
+          font-size="20" fill="#123c33">1</text>
+
+    <text x="65" y="275"
+          font-size="20" fill="#123c33">0</text>
+
+    <!-- Onda de reloj -->
+
+    <path d="M110 270 H210
+             V180 H410 V270
+             H610 V180 H810
+             V270 H1010 V180 H1100"
+          stroke="#0f766e"
+          stroke-width="5"
+          fill="none"
+          stroke-linejoin="round"/>
+
+    <!-- Periodo completo -->
+
+    <g stroke="#d69a1b" stroke-width="3">
+
+      <line x1="210" y1="145" x2="610" y2="145"/>
+
+      <line x1="210" y1="135" x2="210" y2="155"/>
+
+      <line x1="610" y1="135" x2="610" y2="155"/>
+
+    </g>
+
+    <text x="410" y="134"
+          font-size="20" font-weight="bold"
+          text-anchor="middle" fill="#123c33">
+      Periodo T
+    </text>
+
+    <!-- Tiempos alto y bajo -->
+
+    <g stroke="#52665f" stroke-width="2">
+
+      <line x1="210" y1="295" x2="410" y2="295"/>
+
+      <line x1="410" y1="295" x2="610" y2="295"/>
+
+      <line x1="210" y1="288" x2="210" y2="302"/>
+
+      <line x1="410" y1="288" x2="410" y2="302"/>
+
+      <line x1="610" y1="288" x2="610" y2="302"/>
+
+    </g>
+
+    <text x="310" y="324"
+          font-size="18"
+          text-anchor="middle" fill="#123c33">
+      tH: tiempo alto
+    </text>
+
+    <text x="510" y="324"
+          font-size="18"
+          text-anchor="middle" fill="#123c33">
+      tL: tiempo bajo
+    </text>
+
+    <text x="210" y="350"
+          font-size="15"
+          text-anchor="middle" fill="#0f766e">
+      Flanco ascendente
+    </text>
+
+    <text x="610" y="350"
+          font-size="15"
+          text-anchor="middle" fill="#0f766e">
+      Siguiente flanco ascendente
+    </text>
+
+    <!-- Fórmulas -->
+
+    <rect x="45" y="390"
+          width="350" height="75"
+          rx="12" fill="#123c33"/>
+
+    <rect x="425" y="390"
+          width="350" height="75"
+          rx="12" fill="#0f766e"/>
+
+    <rect x="805" y="390"
+          width="350" height="75"
+          rx="12" fill="#123c33"/>
+
+    <g font-size="22" fill="#ffffff"
+       text-anchor="middle">
+
+      <text x="220" y="436">T = tH + tL</text>
+
+      <text x="600" y="436">f = 1/T</text>
+
+      <text x="980" y="436">D = (tH/T) × 100 %</text>
+
+    </g>
+
+  </g>
+
+</svg>
