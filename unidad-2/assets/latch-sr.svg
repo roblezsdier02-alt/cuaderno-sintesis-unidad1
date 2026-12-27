@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="560"
+     viewBox="0 0 1200 560">
+
+  <rect width="1200" height="560"
+        rx="22" fill="#eef5f1"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="600" y="50"
+          font-size="31" font-weight="bold"
+          text-anchor="middle" fill="#123c33">
+      LATCH SR Y REALIMENTACIÓN
+    </text>
+
+    <text x="600" y="82"
+          font-size="19" text-anchor="middle"
+          fill="#52665f">
+      Dos compuertas NOR permiten almacenar un bit
+    </text>
+
+    <!-- Circuito -->
+
+    <rect x="35" y="110" width="590" height="390"
+          rx="15" fill="#ffffff" stroke="#b5cec2"/>
+
+    <rect x="240" y="155"
+          width="190" height="105"
+          rx="10" fill="#0f766e"/>
+
+    <rect x="240" y="350"
+          width="190" height="105"
+          rx="10" fill="#0f766e"/>
+
+    <g fill="#ffffff" text-anchor="middle">
+      <text x="335" y="197" font-size="25">NOR</text>
+      <text x="335" y="230" font-size="16">Q = (R + Q')'</text>
+
+      <text x="335" y="392" font-size="25">NOR</text>
+      <text x="335" y="425" font-size="16">Q' = (S + Q)'</text>
+    </g>
+
+    <g stroke="#123c33" stroke-width="4" fill="none">
+
+      <line x1="90" y1="178" x2="240" y2="178"/>
+
+      <line x1="90" y1="373" x2="240" y2="373"/>
+
+      <line x1="430" y1="207" x2="550" y2="207"/>
+
+      <line x1="430" y1="402" x2="550" y2="402"/>
+
+    </g>
+
+    <!-- Realimentación Q hacia NOR inferior -->
+
+    <path d="M465 207 V290 H185 V432 H240"
+          fill="none" stroke="#d69a1b"
+          stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Realimentación Q' hacia NOR superior -->
+
+    <path d="M500 402 V315 H155 V237 H240"
+          fill="none" stroke="#0f766e"
+          stroke-width="4" stroke-linejoin="round"/>
+
+    <circle cx="465" cy="207" r="5" fill="#d69a1b"/>
+
+    <circle cx="500" cy="402" r="5" fill="#0f766e"/>
+
+    <g font-size="25" font-weight="bold" fill="#123c33">
+
+      <text x="60" y="186">R</text>
+
+      <text x="60" y="381">S</text>
+
+      <text x="563" y="215">Q</text>
+
+      <text x="563" y="410">Q'</text>
+
+    </g>
+
+    <!-- Tabla NOR -->
+
+    <rect x="650" y="110" width="515" height="185"
+          rx="15" fill="#ffffff" stroke="#b5cec2"/>
+
+    <text x="675" y="145"
+          font-size="22" font-weight="bold"
+          fill="#123c33">Latch NOR: S, R</text>
+
+    <g font-size="18" fill="#123c33">
+
+      <text x="675" y="176">00 — Mantener estado anterior</text>
+
+      <text x="675" y="207">01 — Reset: Q = 0</text>
+
+      <text x="675" y="238">10 — Set: Q = 1</text>
+
+      <text x="675" y="269" fill="#c0392b">11 — Estado prohibido</text>
+
+    </g>
+
+    <!-- Tabla NAND -->
+
+    <rect x="650" y="315" width="515" height="185"
+          rx="15" fill="#ffffff" stroke="#b5cec2"/>
+
+    <text x="675" y="350"
+          font-size="22" font-weight="bold"
+          fill="#123c33">Latch NAND: S', R'</text>
+
+    <g font-size="18" fill="#123c33">
+
+      <text x="675" y="381">11 — Mantener estado anterior</text>
+
+      <text x="675" y="412">01 — Set: Q = 1</text>
+
+      <text x="675" y="443">10 — Reset: Q = 0</text>
+
+      <text x="675" y="474" fill="#c0392b">00 — Estado prohibido</text>
+
+    </g>
+
+    <text x="600" y="535"
+          text-anchor="middle"
+          font-size="18" fill="#52665f">
+      NOR: entradas activas en alto · NAND: entradas activas en bajo
+    </text>
+
+  </g>
+
+</svg>
