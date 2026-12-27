@@ -8,7 +8,7 @@
 
 ## DISEÑO DE CIRCUITOS
 
-### Unidad 1 · Análisis de lógica combinacional con diseño clásico
+### Unidades 1 y 2
 
 <br>
 
@@ -31,15 +31,34 @@
 
 ---
 
-> **Cuaderno académico digital de consulta, estudio y síntesis de la Unidad 1**
+> **Cuaderno académico digital de consulta, estudio y síntesis de Diseño de Circuitos**
 
 </div>
 
 ---
 
+# 📚 Unidades de aprendizaje
+
+El cuaderno digital se encuentra organizado por unidades, permitiendo consultar de manera ordenada los contenidos teóricos, diagramas, ejemplos y conocimientos desarrollados durante la asignatura.
+
+| Unidad | Tema principal | Semanas | Acceso |
+|:---:|---|:---:|:---:|
+| 📘 **Unidad 1** | Análisis de lógica combinacional con diseño clásico | 1, 2, 3 y 4 | [**Abrir →**](#indice) |
+| 📗 **Unidad 2** | Análisis de lógica secuencial y diseño clásico | 7, 8 y 9; semana 5 como antecedente | [**Abrir →**](./unidad-2/README.md) |
+
+<p align="center">
+  <a href="#indice"><strong>📘 Unidad 1</strong></a>
+  &nbsp; | &nbsp;
+  <a href="./unidad-2/README.md"><strong>📗 Unidad 2</strong></a>
+</p>
+
+---
+
 <a id="indice"></a>
 
-# 📑 Índice general
+# 📑 Índice general — Unidad 1
+
+## Análisis de lógica combinacional con diseño clásico
 
 Este cuaderno digital reúne y organiza los principales conocimientos
 desarrollados durante la **Unidad 1 de Diseño de Circuitos**.
@@ -684,6 +703,8 @@ Semana 4
 Resumen
    ↓
 Ejemplos resueltos
+   ↓
+Unidad 2
 ```
 
 ---
@@ -714,7 +735,49 @@ Ejemplos resueltos
 
 ➡️ [Ejemplos Resueltos](ejemplos-resueltos/README.md)
 
+### 📗 Siguiente unidad
+
+➡️ [Unidad 2 — Circuitos secuenciales](./unidad-2/README.md)
+
 ---
+
+# 📗 Continuación del aprendizaje — Unidad 2
+
+Después de estudiar los fundamentos de los circuitos combinacionales, se continúa con el análisis de sistemas digitales capaces de almacenar información y conservar estados.
+
+La Unidad 2 incorpora el estudio complementario de los siguientes temas:
+
+| Semana | Tema principal |
+|:---:|---|
+| **Semana 5** | Multiplexores, demultiplexores, codificadores y decodificadores |
+| **Semana 7** | Circuitos secuenciales, latches y señales de reloj |
+| **Semana 8** | Flip-flops D, JK y T |
+| **Semana 9** | Máquinas de estados Moore y Mealy |
+
+La semana 5 corresponde a la Unidad 1 del sílabo y se incluye como antecedente para el aprendizaje de la Unidad 2.
+
+```mermaid
+flowchart TD
+
+    A["📘 Unidad 1<br/>Lógica combinacional"]
+
+    A --> B["Selección y codificación de datos"]
+
+    B --> C["Elementos de memoria"]
+
+    C --> D["Latches y flip-flops"]
+
+    D --> E["Máquinas de estados"]
+
+    E --> F["📗 Unidad 2<br/>Diseño secuencial"]
+```
+
+<p align="center">
+  <a href="./unidad-2/README.md">
+    <strong>📗 ABRIR CUADERNO DE SÍNTESIS — UNIDAD 2 →</strong>
+  </a>
+</p>
+
 ---
 
 # 🤖 Declaración de uso de Inteligencia Artificial
@@ -745,6 +808,7 @@ mantener coherencia con los temas desarrollados durante la Unidad 1.
 > diagramas y recursos visuales para el cuaderno digital.
 
 ---
+
 # ✅ Conclusión
 
 Durante la Unidad 1 se desarrolló progresivamente el proceso necesario para
@@ -779,7 +843,7 @@ VERIFICAR
 
 # 🎓 CUADERNO DIGITAL DE SÍNTESIS
 
-### Unidad 1 · Diseño de Circuitos
+### Diseño de Circuitos · Unidades 1 y 2
 
 **Universidad Nacional de Loja**  
 **Carrera de Computación**
@@ -788,6 +852,6 @@ VERIFICAR
 
 <br>
 
-[⬆️ Volver al índice](#indice)
+[⬆️ Volver al índice](#indice) | [📗 Continuar a la Unidad 2](./unidad-2/README.md)
 
 </div>
