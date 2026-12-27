@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="510"
+     viewBox="0 0 1200 510">
+
+  <defs>
+    <marker id="flecha" markerWidth="9"
+            markerHeight="9" refX="8" refY="4"
+            orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="510"
+        rx="22" fill="#eef5f1"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="600" y="50"
+          text-anchor="middle"
+          font-size="30" font-weight="bold"
+          fill="#123c33">
+      CONVERSIÓN BCD A SIETE SEGMENTOS
+    </text>
+
+    <text x="600" y="83"
+          text-anchor="middle"
+          font-size="19" fill="#52665f">
+      Ejemplo: representación del dígito decimal 5
+    </text>
+
+    <!-- Entrada -->
+
+    <rect x="55" y="175"
+          width="215" height="125"
+          rx="15" fill="#123c33"/>
+
+    <text x="162" y="210"
+          font-size="20"
+          text-anchor="middle"
+          fill="#b6e4d0">
+      Entrada BCD
+    </text>
+
+    <text x="162" y="265"
+          font-size="42" font-weight="bold"
+          text-anchor="middle"
+          fill="#ffffff">
+      0101
+    </text>
+
+    <!-- Decodificador -->
+
+    <line x1="270" y1="237"
+          x2="385" y2="237"
+          stroke="#0f766e"
+          stroke-width="4"
+          marker-end="url(#flecha)"/>
+
+    <rect x="385" y="155"
+          width="245" height="165"
+          rx="15" fill="#0f766e"/>
+
+    <text x="507" y="224"
+          font-size="36" font-weight="bold"
+          text-anchor="middle"
+          fill="#ffffff">
+      74LS47
+    </text>
+
+    <text x="507" y="262"
+          font-size="19"
+          text-anchor="middle"
+          fill="#ffffff">
+      Decodificador BCD
+    </text>
+
+    <text x="507" y="291"
+          font-size="16"
+          text-anchor="middle"
+          fill="#b6e4d0">
+      Salidas activas en bajo
+    </text>
+
+    <line x1="630" y1="237"
+          x2="815" y2="237"
+          stroke="#0f766e"
+          stroke-width="4"
+          marker-end="url(#flecha)"/>
+
+    <text x="720" y="221"
+          text-anchor="middle"
+          font-size="18" fill="#123c33">
+      a, b, c, d, e, f, g
+    </text>
+
+    <!-- Display -->
+
+    <rect x="815" y="108"
+          width="310" height="300"
+          rx="18" fill="#202a28"/>
+
+    <!-- Segmentos encendidos -->
+
+    <g fill="#fa4b4e">
+      <rect x="902" y="137" width="135" height="20" rx="5"/>
+      <rect x="874" y="162" width="20" height="80" rx="5"/>
+      <rect x="902" y="247" width="135" height="20" rx="5"/>
+      <rect x="1045" y="272" width="20" height="80" rx="5"/>
+      <rect x="902" y="357" width="135" height="20" rx="5"/>
+    </g>
+
+    <!-- Segmentos apagados -->
+
+    <g fill="#44534d">
+      <rect x="1045" y="162" width="20" height="80" rx="5"/>
+      <rect x="874" y="272" width="20" height="80" rx="5"/>
+    </g>
+
+    <!-- Etiquetas -->
+
+    <g fill="#ffffff" font-size="17"
+       text-anchor="middle">
+
+      <text x="970" y="130">a</text>
+      <text x="1082" y="208">b</text>
+      <text x="1082" y="320">c</text>
+      <text x="970" y="399">d</text>
+      <text x="857" y="320">e</text>
+      <text x="857" y="208">f</text>
+      <text x="970" y="240">g</text>
+
+    </g>
+
+    <!-- Información inferior -->
+
+    <text x="600" y="450"
+          font-size="21"
+          font-weight="bold"
+          text-anchor="middle"
+          fill="#123c33">
+      Segmentos activos: a, c, d, f y g
+    </text>
+
+    <text x="600" y="482"
+          font-size="17"
+          text-anchor="middle"
+          fill="#52665f">
+      Display de ánodo común con resistencias limitadoras
+    </text>
+
+  </g>
+
+</svg>
