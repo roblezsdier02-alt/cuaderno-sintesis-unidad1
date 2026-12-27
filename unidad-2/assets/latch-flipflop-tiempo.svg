@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="560"
+     viewBox="0 0 1200 560">
+
+  <rect width="1200" height="560"
+        rx="22" fill="#eef5f1"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="600" y="50"
+          font-size="30" font-weight="bold"
+          text-anchor="middle" fill="#123c33">
+      LATCH D FRENTE A FLIP-FLOP D
+    </text>
+
+    <text x="600" y="84"
+          font-size="18"
+          text-anchor="middle" fill="#52665f">
+      Comparación idealizada de señales temporales
+    </text>
+
+    <rect x="35" y="110" width="1130" height="365"
+          rx="15" fill="#ffffff"/>
+
+    <!-- Cuadrícula temporal -->
+
+    <g stroke="#d2e0d9" stroke-width="1">
+
+      <line x1="280" y1="120" x2="280" y2="460"/>
+      <line x1="380" y1="120" x2="380" y2="460"/>
+      <line x1="480" y1="120" x2="480" y2="460"/>
+      <line x1="580" y1="120" x2="580" y2="460"/>
+      <line x1="680" y1="120" x2="680" y2="460"/>
+      <line x1="780" y1="120" x2="780" y2="460"/>
+      <line x1="880" y1="120" x2="880" y2="460"/>
+      <line x1="980" y1="120" x2="980" y2="460"/>
+      <line x1="1080" y1="120" x2="1080" y2="460"/>
+
+    </g>
+
+    <!-- Etiquetas -->
+
+    <g fill="#123c33" font-size="23" font-weight="bold">
+
+      <text x="65" y="166">CLK / EN</text>
+
+      <text x="65" y="251">D</text>
+
+      <text x="65" y="336">Q latch D</text>
+
+      <text x="65" y="421">Q flip-flop D</text>
+
+    </g>
+
+    <!-- Ondas digitales -->
+
+    <g fill="none" stroke="#0f766e"
+       stroke-width="4" stroke-linejoin="round">
+
+      <!-- Reloj -->
+
+      <path d="M280 180
+               H380 V140 H580 V180
+               H780 V140 H980 V180 H1080"/>
+
+      <!-- Entrada D -->
+
+      <path d="M280 265
+               H480 V225 H880 V265 H1080"/>
+
+      <!-- Latch D -->
+
+      <path d="M280 350
+               H480 V310 H880 V350 H1080"/>
+
+      <!-- Flip-flop D -->
+
+      <path d="M280 435
+               H780 V395 H1080"/>
+
+    </g>
+
+    <!-- Flancos ascendentes -->
+
+    <g stroke="#d69a1b"
+       stroke-width="3"
+       stroke-dasharray="8 6">
+
+      <line x1="380" y1="120" x2="380" y2="460"/>
+
+      <line x1="780" y1="120" x2="780" y2="460"/>
+
+    </g>
+
+    <text x="600" y="510"
+          font-size="20" font-weight="bold"
+          text-anchor="middle" fill="#123c33">
+      Latch: sensible a nivel. Flip-flop: sensible a flanco.
+    </text>
+
+    <text x="600" y="538"
+          font-size="16"
+          text-anchor="middle" fill="#52665f">
+      Estado inicial Q = 0. Líneas doradas: flancos ascendentes.
+    </text>
+
+  </g>
+
+</svg>
