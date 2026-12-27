@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="540"
+     viewBox="0 0 1200 540">
+
+  <title>Portada Unidad 2 - Diseño de Circuitos</title>
+
+  <defs>
+    <linearGradient id="fondo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102a28"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+
+    <pattern id="cuadricula"
+             width="40" height="40"
+             patternUnits="userSpaceOnUse">
+
+      <path d="M40 0 H0 V40"
+            fill="none"
+            stroke="#ffffff"
+            stroke-width="1"
+            opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <!-- Fondo -->
+
+  <rect width="1200" height="540"
+        rx="24" fill="url(#fondo)"/>
+
+  <rect width="1200" height="540"
+        rx="24" fill="url(#cuadricula)"/>
+
+  <!-- Contenido académico -->
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="65" y="65"
+          fill="#b6e4d0"
+          font-size="20"
+          font-weight="bold">
+      UNIVERSIDAD NACIONAL DE LOJA
+    </text>
+
+    <rect x="65" y="92"
+          width="105" height="5"
+          rx="2" fill="#f4cf69"/>
+
+    <text x="65" y="153"
+          fill="#ffffff"
+          font-size="44"
+          font-weight="bold">
+      DISEÑO DE CIRCUITOS
+    </text>
+
+    <text x="65" y="210"
+          fill="#f4cf69"
+          font-size="27"
+          font-weight="bold">
+      CUADERNO DIGITAL DE SÍNTESIS
+    </text>
+
+    <text x="65" y="283"
+          fill="#ffffff"
+          font-size="54"
+          font-weight="bold">
+      UNIDAD 2
+    </text>
+
+    <text x="65" y="330"
+          fill="#d2f0e7"
+          font-size="24">
+      Análisis de lógica secuencial
+    </text>
+
+    <text x="65" y="365"
+          fill="#d2f0e7"
+          font-size="24">
+      con diseño clásico
+    </text>
+
+    <line x1="65" y1="397"
+          x2="670" y2="397"
+          stroke="#f4cf69"
+          stroke-width="2"/>
+
+    <text x="65" y="435"
+          fill="#ffffff"
+          font-size="21"
+          font-weight="bold">
+      Sdier Emanuel Roblez Roblez
+    </text>
+
+    <text x="65" y="470"
+          fill="#b6e4d0"
+          font-size="18">
+      Computación · Segundo ciclo A
+    </text>
+
+    <text x="65" y="500"
+          fill="#b6e4d0"
+          font-size="17">
+      Septiembre 2026 – Marzo 2027
+    </text>
+
+    <!-- Diagrama de flip-flop D -->
+
+    <rect x="805" y="150"
+          width="250" height="220"
+          rx="15"
+          fill="#edf8f3"
+          stroke="#f4cf69"
+          stroke-width="3"/>
+
+    <text x="930" y="193"
+          fill="#123c33"
+          font-size="22"
+          font-weight="bold"
+          text-anchor="middle">
+      FLIP-FLOP D
+    </text>
+
+    <text x="825" y="248"
+          fill="#123c33"
+          font-size="27"
+          font-weight="bold">
+      D
+    </text>
+
+    <text x="1005" y="248"
+          fill="#123c33"
+          font-size="27"
+          font-weight="bold">
+      Q
+    </text>
+
+    <text x="995" y="326"
+          fill="#123c33"
+          font-size="27"
+          font-weight="bold">
+      Q'
+    </text>
+
+    <!-- Conexiones -->
+
+    <g fill="none"
+       stroke="#f4cf69"
+       stroke-width="4"
+       stroke-linecap="round">
+
+      <line x1="740" y1="240"
+            x2="805" y2="240"/>
+
+      <line x1="1055" y1="240"
+            x2="1120" y2="240"/>
+
+      <line x1="1055" y1="318"
+            x2="1120" y2="318"/>
+
+      <line x1="740" y1="318"
+            x2="805" y2="318"/>
+
+    </g>
+
+    <!-- Indicador de flanco -->
+
+    <path d="M805 304 L823 318 L805 332"
+          fill="none"
+          stroke="#123c33"
+          stroke-width="3"/>
+
+    <text x="725" y="350"
+          fill="#ffffff"
+          font-size="18">
+      CLK
+    </text>
+
+    <!-- Señal digital -->
+
+    <path d="M760 420 H800 V390 H860
+             V420 H920 V390 H980
+             V420 H1040 V390 H1100"
+          fill="none"
+          stroke="#f4cf69"
+          stroke-width="4"
+          stroke-linejoin="round"/>
+
+    <text x="930" y="465"
+          text-anchor="middle"
+          fill="#b6e4d0"
+          font-size="18"
+          font-weight="bold">
+      MEMORIA · ESTADO · RELOJ
+    </text>
+
+  </g>
+
+</svg>
