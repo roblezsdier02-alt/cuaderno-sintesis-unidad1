@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="710"
+     viewBox="0 0 1200 710">
+
+  <rect width="1200" height="710"
+        rx="22" fill="#eef5f1"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="600" y="48"
+          font-size="30" font-weight="bold"
+          text-anchor="middle" fill="#123c33">
+      DIAGRAMAS TEMPORALES DE FLIP-FLOPS
+    </text>
+
+    <text x="600" y="80"
+          font-size="18"
+          text-anchor="middle" fill="#52665f">
+      Comparación de los estados D, JK y T
+    </text>
+
+    <rect x="30" y="100"
+          width="1140" height="550"
+          rx="15" fill="#ffffff"/>
+
+    <!-- Flancos activos -->
+
+    <g stroke="#d69a1b" stroke-width="2"
+       stroke-dasharray="7 5">
+
+      <line x1="350" y1="125" x2="350" y2="630"/>
+
+      <line x1="500" y1="125" x2="500" y2="630"/>
+
+      <line x1="650" y1="125" x2="650" y2="630"/>
+
+      <line x1="800" y1="125" x2="800" y2="630"/>
+
+      <line x1="950" y1="125" x2="950" y2="630"/>
+
+    </g>
+
+    <g font-size="17" fill="#123c33"
+       text-anchor="middle">
+
+      <text x="350" y="120">1</text>
+      <text x="500" y="120">2</text>
+      <text x="650" y="120">3</text>
+      <text x="800" y="120">4</text>
+      <text x="950" y="120">5</text>
+
+    </g>
+
+    <!-- Etiquetas -->
+
+    <g font-size="21" font-weight="bold"
+       fill="#123c33">
+
+      <text x="60" y="154">CLK</text>
+
+      <text x="60" y="219">D</text>
+
+      <text x="60" y="284">Q (D)</text>
+
+      <text x="60" y="349">J</text>
+
+      <text x="60" y="414">K</text>
+
+      <text x="60" y="479">Q (JK)</text>
+
+      <text x="60" y="544">T</text>
+
+      <text x="60" y="609">Q (T)</text>
+
+    </g>
+
+    <!-- Líneas digitales -->
+
+    <g stroke="#0f766e" stroke-width="4"
+       fill="none" stroke-linejoin="round">
+
+      <!-- CLK -->
+
+      <path d="M270 160 H350 V132 H395 V160
+               H500 V132 H545 V160
+               H650 V132 H695 V160
+               H800 V132 H845 V160
+               H950 V132 H995 V160 H1100"/>
+
+      <!-- Entrada D -->
+
+      <path d="M270 225 H300 V197 H440 V225
+               H590 V197 H890 V225 H1100"/>
+
+      <!-- Salida Q del flip-flop D -->
+
+      <path d="M270 290 H350 V262 H500 V290
+               H650 V262 H950 V290 H1100"/>
+
+      <!-- Entrada J -->
+
+      <path d="M270 355 H300 V327 H440 V355
+               H590 V327 H890 V355 H1100"/>
+
+      <!-- Entrada K -->
+
+      <path d="M270 420 H590 V392 H1100"/>
+
+      <!-- Salida Q del flip-flop JK -->
+
+      <path d="M270 485 H350 V457 H650 V485
+               H800 V457 H950 V485 H1100"/>
+
+      <!-- Entrada T constante en 1 -->
+
+      <path d="M270 522 H1100"/>
+
+      <!-- Salida Q del flip-flop T -->
+
+      <path d="M270 615 H350 V587 H500 V615
+               H650 V587 H800 V615
+               H950 V587 H1100"/>
+
+    </g>
+
+    <!-- Información inferior -->
+
+    <text x="600" y="677"
+          font-size="19" font-weight="bold"
+          text-anchor="middle" fill="#123c33">
+      Estado inicial Q = 0 · Captura en flancos ascendentes
+    </text>
+
+    <text x="600" y="699"
+          font-size="15"
+          text-anchor="middle" fill="#52665f">
+      Diagramas ideales sin retardos de propagación.
+    </text>
+
+  </g>
+
+</svg>
