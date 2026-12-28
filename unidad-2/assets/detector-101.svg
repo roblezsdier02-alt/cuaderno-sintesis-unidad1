@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="540"
+     viewBox="0 0 1200 540">
+
+  <title>Detector Mealy de secuencia 101</title>
+
+  <defs>
+    <marker id="flecha" markerWidth="9" markerHeight="9"
+            refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#0f766e"/>
+    </marker>
+
+    <marker id="deteccion" markerWidth="9" markerHeight="9"
+            refX="8" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#d69a1b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="540" rx="22" fill="#eef5f1"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="600" y="48" font-size="31"
+          font-weight="bold" text-anchor="middle" fill="#123c33">
+      DETECTOR DE SECUENCIA BINARIA 101
+    </text>
+
+    <text x="600" y="83" font-size="19"
+          text-anchor="middle" fill="#52665f">
+      Modelo Mealy con solapamiento
+    </text>
+
+    <!-- Estados -->
+
+    <g fill="#0f766e" stroke="#123c33" stroke-width="3">
+
+      <circle cx="180" cy="250" r="75"/>
+
+      <circle cx="600" cy="250" r="75"/>
+
+      <circle cx="1020" cy="250" r="75"/>
+
+    </g>
+
+    <g fill="#ffffff" text-anchor="middle">
+
+      <text x="180" y="240" font-size="32"
+            font-weight="bold">S0</text>
+
+      <text x="180" y="275" font-size="23">00</text>
+
+      <text x="600" y="240" font-size="32"
+            font-weight="bold">S1</text>
+
+      <text x="600" y="275" font-size="23">01</text>
+
+      <text x="1020" y="240" font-size="32"
+            font-weight="bold">S2</text>
+
+      <text x="1020" y="275" font-size="23">10</text>
+
+    </g>
+
+    <!-- Transiciones normales -->
+
+    <g stroke="#0f766e" stroke-width="4"
+       fill="none" marker-end="url(#flecha)">
+
+      <!-- Estado inicial -->
+
+      <path d="M35 250 H105"/>
+
+      <!-- S0 a S1 -->
+
+      <path d="M255 250 H525"/>
+
+      <!-- S1 a S2 -->
+
+      <path d="M675 250 H945"/>
+
+      <!-- S2 a S0 -->
+
+      <path d="M1020 175 V135 H180 V175"/>
+
+      <!-- S0 a S0 -->
+
+      <path d="M145 316
+               C80 435 280 435 215 316"/>
+
+      <!-- S1 a S1 -->
+
+      <path d="M565 316
+               C500 435 700 435 635 316"/>
+
+    </g>
+
+    <!-- Transición de detección -->
+
+    <path d="M968 304
+             C900 377 740 377 652 304"
+          fill="none" stroke="#d69a1b"
+          stroke-width="5"
+          marker-end="url(#deteccion)"/>
+
+    <!-- Etiquetas de transiciones -->
+
+    <g font-size="22" font-weight="bold"
+       text-anchor="middle" fill="#123c33">
+
+      <text x="390" y="234">1/0</text>
+
+      <text x="810" y="234">0/0</text>
+
+      <text x="600" y="125">0/0</text>
+
+      <text x="180" y="416">0/0</text>
+
+      <text x="600" y="416">1/0</text>
+
+    </g>
+
+    <text x="810" y="375"
+          text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#b78c24">
+      1/1 · SECUENCIA DETECTADA
+    </text>
+
+    <text x="70" y="235" font-size="15"
+          text-anchor="middle" fill="#52665f">Inicio</text>
+
+    <!-- Significados -->
+
+    <text x="180" y="455" font-size="17"
+          text-anchor="middle" fill="#123c33">
+      Sin prefijo
+    </text>
+
+    <text x="600" y="455" font-size="17"
+          text-anchor="middle" fill="#123c33">
+      Reconocido: 1
+    </text>
+
+    <text x="1020" y="455" font-size="17"
+          text-anchor="middle" fill="#123c33">
+      Reconocido: 10
+    </text>
+
+    <rect x="45" y="475" width="1110" height="48"
+          rx="10" fill="#ffffff"/>
+
+    <text x="600" y="505" font-size="18"
+          text-anchor="middle" fill="#52665f">
+      Entrada / Salida · El último 1 puede iniciar otra detección.
+    </text>
+
+  </g>
+
+</svg>
